@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SimuENEM 2026</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+SimuENEM
+<span>Edição 2026</span>
+</div>
+
+<div class="timer-box" id="timerBox">
+
+<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#6a4fb8" stroke-width="2">
+<circle cx="12" cy="12" r="10"/>
+<polyline points="12 6 12 12 16 14"/>
+</svg>
+
+<span id="timer">00:00</span>
+
+</div>
+
+</header>
+
+
+<div id="menuAreas">
+
+<div>
+<div class="home-title">Prepare-se para o ENEM com confiança</div>
+
+<div class="home-sub">
+Simulado completo com questões reais do ENEM.
+Escolha uma área para começar.
+</div>
+</div>
+
+<div class="cards-grid">
+
+<div class="area-card ac-lc" onclick="iniciarArea('Linguagens')">
+<h3>Linguagens</h3>
+<p>Português · Literatura · Inglês</p>
+</div>
+
+<div class="area-card ac-cn" onclick="iniciarArea('Natureza')">
+<h3>Ciências da Natureza</h3>
+<p>Química · Física · Biologia</p>
+</div>
+
+<div class="area-card ac-ch" onclick="iniciarArea('Humanas')">
+<h3>Ciências Humanas</h3>
+<p>História · Geografia · Filosofia</p>
+</div>
+
+<div class="area-card ac-mt" onclick="iniciarArea('Matemática')">
+<h3>Matemática</h3>
+<p>Álgebra · Geometria · Estatística</p>
+</div>
+
+<div class="area-card ac-red" onclick="iniciarRedacao()">
+<h3>Redação</h3>
+<p>Tema dissertativo-argumentativo</p>
+</div>
+
+</div>
+
+</div>
+
+<div id="questoesContainer"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,163 @@
+:root{
+
+    --rose:#f8b4c8;
+    --lav:#c5b8f0;
+    --mint:#a8e6cf;
+    --sky:#a8d8f0;
+    --cream:#fdf8f0;
+    --white:#fff;
+    --text:#3d3452;
+    
+    }
+    
+    *{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+    }
+    
+    body{
+    
+    font-family:"DM Sans",sans-serif;
+    background:var(--cream);
+    color:var(--text);
+    min-height:100vh;
+    
+    }
+    
+    header{
+    
+    height:64px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 28px;
+    background:white;
+    
+    }
+    
+    .logo{
+    
+    font-family:"Playfair Display",serif;
+    font-weight:900;
+    font-size:1.4rem;
+    
+    }
+    
+    .logo span{
+    
+    display:block;
+    font-size:0.6rem;
+    
+    }
+    
+    #menuAreas{
+    
+    max-width:900px;
+    margin:auto;
+    padding:60px 20px;
+    text-align:center;
+    
+    }
+    
+    .home-title{
+    
+    font-size:2.5rem;
+    font-family:"Playfair Display",serif;
+    font-weight:900;
+    
+    }
+    
+    .home-sub{
+    
+    margin-top:10px;
+    color:#666;
+    
+    }
+    
+    .cards-grid{
+    
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:16px;
+    margin-top:30px;
+    
+    }
+    
+    .area-card{
+    
+    background:white;
+    padding:20px;
+    border-radius:14px;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0 4px 20px rgba(0,0,0,0.08);
+    
+    }
+    
+    .area-card:hover{
+    
+    transform:translateY(-5px);
+    
+    }
+    
+    .ac-lc{background:#fde8f0;}
+    .ac-cn{background:#e0f7ee;}
+    .ac-ch{background:#fff0e6;}
+    .ac-mt{background:#dff0fa;}
+    .ac-red{background:#ede9fb;}
+    
+    .timer-box{
+    
+    display:none;
+    align-items:center;
+    gap:8px;
+    
+    }
+    
+    #timer{
+    
+    font-weight:700;
+    
+    }
+    
+    #questoesContainer{
+    
+    max-width:900px;
+    margin:auto;
+    padding:30px;
+    
+    }
+    
+    .q-card{
+    
+    background:white;
+    border-radius:18px;
+    padding:24px;
+    margin-bottom:20px;
+    box-shadow:0 6px 20px rgba(0,0,0,0.08);
+    
+    }
+    
+    .q-text{
+    
+    margin-bottom:15px;
+    
+    }
+    
+    .opt-label{
+    
+    display:block;
+    border:2px solid #eee;
+    padding:10px;
+    border-radius:10px;
+    margin-bottom:8px;
+    cursor:pointer;
+    
+    }
+    
+    .opt-label:hover{
+    
+    background:#f7f7f7;
+    
+    }
